@@ -1,0 +1,63 @@
+2026-02-01T00:05:00.000Z INFO  [renewal-job] nightly renewal job started, 28 active monthly subscriptions
+2026-02-01T00:05:00.000Z INFO  [renewal-job] day=2026-02-01 due=2 charged=2 total_cents=6800
+2026-02-10T00:05:00.000Z INFO  [renewal-job] day=2026-02-10 due=2 charged=2 total_cents=12800
+2026-02-15T00:05:00.000Z INFO  [renewal-job] day=2026-02-15 due=2 charged=2 total_cents=4800
+2026-02-28T00:05:00.000Z INFO  [renewal-job] day=2026-02-28 due=6 charged=6 total_cents=34400
+2026-03-01T00:05:00.000Z INFO  [renewal-job] day=2026-03-01 due=6 charged=6 total_cents=26400
+2026-03-02T00:05:00.000Z INFO  [renewal-job] day=2026-03-02 due=6 charged=6 total_cents=24400
+2026-03-03T00:05:00.000Z INFO  [renewal-job] day=2026-03-03 due=6 charged=6 total_cents=34400
+2026-03-10T00:05:00.000Z INFO  [renewal-job] day=2026-03-10 due=2 charged=2 total_cents=12800
+2026-03-15T00:05:00.000Z INFO  [renewal-job] day=2026-03-15 due=2 charged=2 total_cents=4800
+2026-03-28T00:05:00.000Z INFO  [renewal-job] day=2026-03-28 due=6 charged=6 total_cents=34400
+2026-04-01T00:05:00.000Z INFO  [renewal-job] day=2026-04-01 due=6 charged=6 total_cents=26400
+2026-04-02T00:05:00.000Z INFO  [renewal-job] day=2026-04-02 due=6 charged=6 total_cents=24400
+2026-04-03T00:05:00.000Z INFO  [renewal-job] day=2026-04-03 due=6 charged=6 total_cents=34400
+2026-04-10T00:05:00.000Z INFO  [renewal-job] day=2026-04-10 due=2 charged=2 total_cents=12800
+2026-04-15T00:05:00.000Z INFO  [renewal-job] day=2026-04-15 due=2 charged=2 total_cents=4800
+2026-04-28T00:05:00.000Z INFO  [renewal-job] day=2026-04-28 due=6 charged=6 total_cents=34400
+2026-05-01T00:05:00.000Z INFO  [renewal-job] day=2026-05-01 due=6 charged=6 total_cents=26400
+2026-05-02T00:05:00.000Z INFO  [renewal-job] day=2026-05-02 due=6 charged=6 total_cents=24400
+2026-05-03T00:05:00.000Z INFO  [renewal-job] day=2026-05-03 due=6 charged=6 total_cents=34400
+2026-05-10T00:05:00.000Z INFO  [renewal-job] day=2026-05-10 due=2 charged=2 total_cents=12800
+2026-05-15T00:05:00.000Z INFO  [renewal-job] day=2026-05-15 due=2 charged=2 total_cents=4800
+2026-05-28T00:05:00.000Z INFO  [renewal-job] day=2026-05-28 due=6 charged=6 total_cents=34400
+2026-06-01T00:05:00.000Z INFO  [renewal-job] day=2026-06-01 due=6 charged=6 total_cents=26400
+2026-06-02T00:05:00.000Z INFO  [renewal-job] day=2026-06-02 due=6 charged=6 total_cents=24400
+2026-06-03T00:05:00.000Z INFO  [renewal-job] day=2026-06-03 due=6 charged=6 total_cents=34400
+2026-06-10T00:05:00.000Z INFO  [renewal-job] day=2026-06-10 due=2 charged=2 total_cents=12800
+2026-06-15T00:05:00.000Z INFO  [renewal-job] day=2026-06-15 due=2 charged=2 total_cents=4800
+2026-06-28T00:05:00.000Z INFO  [renewal-job] day=2026-06-28 due=6 charged=6 total_cents=34400
+2026-07-01T06:00:00.000Z INFO  [audit] monthly renewal audit started (expected = same day-of-month each month, clamped to month length)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1013 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1014 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1015 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1016 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1017 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1018 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1019 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1020 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1021 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1022 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1023 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1024 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1025 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1026 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1027 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z ERROR [audit] sub_1028 no renewal charged in 2026-02 (expected 2026-02-28)
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1013 renewal off schedule: charged 2026-03-01, expected 2026-03-29
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1014 renewal off schedule: charged 2026-03-01, expected 2026-03-29
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1015 renewal off schedule: charged 2026-03-01, expected 2026-03-29
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1016 renewal off schedule: charged 2026-03-01, expected 2026-03-29
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1017 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1018 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1019 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1020 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1021 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1022 renewal off schedule: charged 2026-03-02, expected 2026-03-30
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1023 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1024 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1025 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1026 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1027 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z WARN  [audit] sub_1028 renewal off schedule: charged 2026-03-03, expected 2026-03-31
+2026-07-01T06:00:00.000Z ERROR [audit] audit failed: 16 subscriptions skipped a billing month, 16 subscriptions billed on the wrong day (16 missed renewals Feb-Jun)
